@@ -56,7 +56,32 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    float math, science, english, avg;
+    scanf("%f %f %f", &math, &science, &english);
+    avg = (math + science + english) / 3.0f;
+    printf("%.2f\n", avg);
+    if (avg >= 90.0f) {
+        printf("A\n");
+    } else {
+        if (avg >= 75.0f) {
+            printf("B\n");
+        } else {
+            if (avg >= 50.0f) {
+                printf("C\n");
+            } else {
+                printf("F\n");
+            }
+        }
+    }
+    return 0;
+}
+
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b0b5eeae-f464-4628-95e2-fdd6b1b0141f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +113,20 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main() {
+    int number = 15;
+    int i;
+    for (i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", number, i, number * i);
+    }
+    return 0;
+}
+
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94a6ce4a-6ccc-425f-a4b9-60c4acd35f69" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +169,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int n, i = 2, f = 0;
+    scanf("%d", &n);
+    while (i <= n - 1) {
+        if (n % i == 0) {
+            f = 1;
+            break;
+        }
+        i++;
+    }
+    if (f == 0) {
+        printf("Prime\n");
+    } else {
+        printf("Not Prime\n");
+    }
+    return 0;
+}
+
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7532ac2d-2bea-4e15-8e83-d6cc1dee8862" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +239,36 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int n, i, j, k;
+    scanf("%d", &n);
+    for (i = 1; i <= n; i++) {
+        for (j = i; j <= n; j++) {
+            if (i == 1 || j == i) {
+                printf("%d", j);
+            } else {
+                printf(" ");
+            }
+        }
+        k = n - 2;
+        for (j = 1; j <= i - 1; j++) {
+            if (i == n || j == i - 1) {
+                printf("%d", k);
+            } else {
+                printf(" ");
+            }
+            k--;
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7146aea2-c486-4e28-ad01-46d0b59490e8" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +321,27 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+ #Program:
+#include <stdio.h>
+
+int main() {
+    int i, j;
+    printf("0\n");
+    for (i = 7; i >= 1; i--) {
+        for (j = i; j <= 7; j++) {
+            printf("%d", j);
+        }
+        printf("0");
+        for (j = 7; j >= i; j--) {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+#output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8b522ff6-bd35-42bf-9637-b6b05037d241" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
